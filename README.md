@@ -5,7 +5,7 @@ Lastly is a Next.js project that generates dynamic SVG images showcasing your La
 
 It supports multiple endpoints to visualize artists, tracks, albums, and recent activity for any Last.fm user - all rendered server-side as SVGs.
 
-> This is not hosted on production anymore: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030/8.
+> This is not hosted on production anymore: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030/. You are more than welcome to clone the repository and host your own instance.
 
 ## API Endpoints
 
