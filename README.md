@@ -5,6 +5,7 @@ Lastly is a Next.js project that generates dynamic SVG images showcasing your La
 
 It supports multiple endpoints to visualize artists, tracks, albums, and recent activity for any Last.fm user - all rendered server-side as SVGs.
 
+> This is not hosted on production anymore: https://support.last.fm/t/api-keys-will-require-pro-from-1st-december/121030/8.
 
 ## API Endpoints
 
@@ -26,7 +27,7 @@ To embed these images in your GitHub README (or other markdown content):
 1. Use the following markdown syntax to display the overall statistics for a user.
 
 ```md
-![Overall Statistics](https://lastly.nisarga.me/api/overall?username=USERNAME&period=overall)
+![Overall Statistics](https://<YOUR_DEPLOYMENT_URL>/api/overall?username=USERNAME&period=overall)
 ```
 
 Replace `USERNAME` with your Last.fm username and `PERIOD` with the desired period (see options below).
@@ -34,7 +35,7 @@ Replace `USERNAME` with your Last.fm username and `PERIOD` with the desired peri
 2. Alternatively, you can use HTML for more control over formatting (e.g., centering the image):
 
 ```html
-<img src="https://lastly.nisarga.me/api/overall?username=USERNAME&period=overall" alt="Overall Statistics" align="center">
+<img src="https://<YOUR_DEPLOYMENT_URL>/api/overall?username=USERNAME&period=overall" alt="Overall Statistics" align="center">
 ```
 
 
